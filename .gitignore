@@ -1,6 +1,4 @@
 .next
-.env
-.env.*
 node_modules
 npm-debug.log.*
 ./report.*.json
@@ -24,7 +22,6 @@ storybook-static
 .vimrc
 
 # VSCode & VSCode's extensions
-.vscode/*
 .history
 
 # JetBrains
@@ -54,3 +51,4 @@ public/static/cmaps
 
 lib/graphql/types/v2/index.ts
 lib/graphql/types/v2/gql.ts
+config.bat
